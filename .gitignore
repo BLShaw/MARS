@@ -1,0 +1,40 @@
+# Model weights
+*.keras
+*.h5
+*.tflite
+*.pb
+*.onnx
+*.pt
+*.pth
+saved_model/
+
+# Dataset and Docs
+dataset/
+data/
+docs/
+
+# Training artifacts
+*.png
+*.csv
+*.txt
+!requirements.txt
+checkpoint/
+logs/
+__pycache__/
+*.pyc
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+.venv/
